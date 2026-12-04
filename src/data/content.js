@@ -1,6 +1,6 @@
 // Edit this file to personalise the portfolio. All copy and links live here.
 export const profile = {
-  name: 'Elias Marlowe', role: 'Creative Frontend Developer',
+  name: 'Rauf Zaidany', role: 'Creative Frontend Developer',
   headline: ['Interfaces', 'worth the', 'ride.'],
   intro: 'I build cinematic, fast and accessible web experiences with React, GSAP and Three.js — where motion serves the story.',
   email: 'hello@example.com',
